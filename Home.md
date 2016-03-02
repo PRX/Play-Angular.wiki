@@ -13,7 +13,7 @@
 Consider:
 * ff & rewind, skip 15 fwd or back - perhaps during pause?
 
-# View Details
+## View Details
 * Embeddable as an iframe
 * Display controls at the bottom of the player
 * Display an image associated with the audio at top
