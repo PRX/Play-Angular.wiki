@@ -20,6 +20,7 @@ Consider:
 * Sharing control (fb, twitter, mail, embed)
 
 Consider:
+* Waveform?
 * Indicate ads visually (i.e. indicator for when an ad is playing?)
 
 ## Ad Playback
