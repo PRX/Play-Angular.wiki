@@ -1,10 +1,5 @@
 # Requirements for V1
 
-## `embed.prx.org` site
-* View list of embeddable episodes for a podcast (embed.prx.org/{podcast path})
-* For each episode, (pre)view player
-* For each episode player, show embed html code
-
 ## Playback Controls
 * Control playback to play or pause
 * Display playback progress (bar?)
@@ -31,4 +26,9 @@ Consider:
 Consider:
 * Indicate ads visually
 * Skip ads or not?
+
+## The `embed.prx.org` site
+* View list of embeddable episodes for a podcast (embed.prx.org/{podcast path})
+* For each episode, (pre)view player
+* For each episode player, show embed html code
 
