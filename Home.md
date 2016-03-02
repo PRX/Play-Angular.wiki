@@ -1,8 +1,9 @@
 # Requirements for V1
 
 ## `embed.prx.org` site
-* View embeddable episodes (embed.prx.org/{podcast path})
-* For each episode, (pre)view player, get embed html code
+* View list of embeddable episodes for a podcast (embed.prx.org/{podcast path})
+* For each episode, (pre)view player
+* For each episode player, show embed html code
 
 ## Playback Controls
 * Control playback to play or pause
